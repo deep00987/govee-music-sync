@@ -40,7 +40,9 @@ jobs:
         run: cargo build --release --target x86_64-pc-windows-gnu
 
       - name: Build NSIS installer
-        run: makensis installer/GoveeMusicSync.nsi
+        run: |
+          mkdir -p dist
+          makensis installer/GoveeMusicSync.nsi
 
       - name: Prepare release artifacts & SHA-256 checksums
         run: |
