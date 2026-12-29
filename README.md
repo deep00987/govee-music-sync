@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <b>Ultra-fast, native Rust Windows 10/11 desktop app for Govee H6178 (<code>H61780A1</code>) USB Bluetooth LED strips.</b><br/>
-  Zero Python, zero .NET, zero JVM — plug &amp; play installer with silky-smooth, punchy WASAPI music sync and motherboard RGB matching.
+  <b>Unofficial, ultra-fast native Rust Windows 10/11 desktop app for Govee H6178 (<code>H61780A1</code>) USB Bluetooth LED strips.</b><br/>
+  Zero Python, zero .NET, zero JVM — personal hobby project with plug &amp; play installer, punchy WASAPI music sync, and motherboard RGB matching.
 </p>
 
 <p align="center">
@@ -119,3 +119,13 @@ The compiled Windows binary imports **only built-in Windows 10/11 system DLLs** 
 - [Scott Lawson — `audio-reactive-led-strip`](https://github.com/scottlawsonbc/audio-reactive-led-strip) & [LedFx](https://github.com/LedFx/LedFx) (triangular Mel filterbank & exponential smoothing)
 - MilkDrop v2.25c `DoCustomSoundAnalysis()` (self-normalizing relative audio bands)
 - [`btleplug`](https://github.com/deviceplug/btleplug), [`wasapi`](https://github.com/HEnquist/wasapi-rs), [`rustfft`](https://github.com/ejmahler/RustFFT), and [`egui` / `eframe`](https://github.com/emilk/egui)
+
+---
+
+## Disclaimer
+
+- **Hobby & personal use only:** This is an independent, non-commercial hobby project created for personal and educational use. It is **not** intended for commercial use, resale, or distribution as a commercial product.
+- **Provided "as is" — run at your own risk:** This software comes with **no warranties or guarantees** of any kind (express or implied), including fitness for a particular purpose or hardware safety. You use it strictly at your own risk; the author is not liable for any damage, malfunction, data loss, or issues resulting from running or modifying this software or sending commands to your LED hardware.
+- **Photosensitivity note:** Music-reactive modes include rapid brightness pulses and flashes. If you are sensitive to flashing lights, stick to **Normal Mode** (`Solid` / `Breathe`) or turn up **Smoothness**.
+- **No affiliation / trademarks:** This project is **unofficial** and is **not** affiliated with, sponsored by, or endorsed by **Govee** (Shenzhen Intellirocks Tech. Co., Ltd.) or any other brand mentioned. It contains no proprietary Govee code, firmware, or logos. All trademarks and product names belong to their respective owners and are used solely to describe hardware compatibility.
+
