@@ -1,8 +1,8 @@
 [package]
 name = "govee-music-sync"
-version = "3.1.0"
+version = "3.1.1"
 edition = "2021"
-description = "Ultra-fast native desktop music sync & motherboard RGB matcher for Govee H6178 BLE LED strips"
+description = "Unofficial native desktop music sync & motherboard RGB matcher for Govee H6178 BLE LED strips (personal hobby project)"
 
 [lib]
 name = "govee_music_sync"

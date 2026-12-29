@@ -1,7 +1,7 @@
-# Govee H6178 Music Sync
+# Music Sync for Govee H6178 (Unofficial)
 
 <p align="center">
-  <img src="assets/app_icon.png" alt="Govee H6178 Music Sync" width="96" />
+  <img src="assets/app_icon.png" alt="Music Sync for Govee H6178 (Unofficial)" width="96" />
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@
 
 ---
 
-## Download (`v3.1.0`)
+## Download (`v3.1.1`)
 
 Grab the latest builds from **[Releases](https://github.com/deep00987/govee-music-sync/releases/latest)**:
 
@@ -61,7 +61,7 @@ Grab the latest builds from **[Releases](https://github.com/deep00987/govee-musi
 
 ## Quick Start on Windows 10 / 11
 
-1. Run **`GoveeMusicSync-Setup.exe`** and launch **Govee H6178 Music Sync**.
+1. Run **`GoveeMusicSync-Setup.exe`** and launch **Music Sync for Govee H6178 (Unofficial)**.
 2. Close the **Govee Home** phone app (BLE strips allow only 1 active connection) and make sure **Bluetooth is ON**.
 3. Click **Connect**, then open **Settings → Test** if you want to verify `R → G → B → Sync`.
    - If power responds but colors don't change, switch **Protocol** to `rgb_seg` (or `rgb_legacy`) and test again.

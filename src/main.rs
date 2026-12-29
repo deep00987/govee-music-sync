@@ -528,6 +528,13 @@ impl GoveeApp {
             if changed {
                 self.mark_dirty();
             }
+
+            ui.add_space(10.0);
+            ui.label(
+                RichText::new("Unofficial hobby project · Not affiliated with Govee · Personal use only, run at your own risk.")
+                    .size(9.5)
+                    .color(MUTED),
+            );
         });
     }
 }
@@ -595,7 +602,12 @@ impl eframe::App for GoveeApp {
             .show(ctx, |ui| {
                 // Minimalist Header Bar
                 ui.horizontal(|ui| {
-                    ui.label(RichText::new("Govee H6178").size(19.0).strong().color(TEXT));
+                    ui.label(RichText::new("Music Sync").size(19.0).strong().color(TEXT));
+                    ui.label(
+                        RichText::new("for Govee H6178 · Unofficial")
+                            .size(10.5)
+                            .color(MUTED),
+                    );
                     let dot_c = if ble_status.is_error || (is_music && audio_err.is_some()) {
                         ERR
                     } else if ble_status.testing {
@@ -821,13 +833,13 @@ impl eframe::App for GoveeApp {
 fn main() -> eframe::Result<()> {
     let options = eframe::NativeOptions {
         viewport: egui::ViewportBuilder::default()
-            .with_title("Govee H6178")
+            .with_title("Music Sync for Govee H6178 (Unofficial)")
             .with_inner_size([560.0, 560.0])
             .with_min_inner_size([480.0, 500.0]),
         ..Default::default()
     };
     eframe::run_native(
-        "Govee H6178",
+        "Music Sync for Govee H6178 (Unofficial)",
         options,
         Box::new(|cc| Ok(Box::new(GoveeApp::new(cc)))),
     )

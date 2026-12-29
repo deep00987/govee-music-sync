@@ -3,9 +3,9 @@
 
 !include "MUI2.nsh"
 
-!define APP_NAME "Govee H6178 Music Sync"
+!define APP_NAME "Music Sync for Govee H6178 (Unofficial)"
 !define APP_EXE "GoveeMusicSync.exe"
-!define APP_VERSION "3.1.0"
+!define APP_VERSION "3.1.1"
 !define APP_PUBLISHER "Custom Build"
 !define INSTALL_KEY "Software\Microsoft\Windows\CurrentVersion\Uninstall\GoveeMusicSync"
 
